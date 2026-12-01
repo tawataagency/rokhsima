@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="drillBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6E1E6"/>
+    </linearGradient>
+    <linearGradient id="drillPen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4D9E2"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B0B8C5"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BD881A"/>
+      <stop offset="50%" stop-color="#F2CE6C"/>
+      <stop offset="100%" stop-color="#A77510"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="195" cy="336" rx="145" ry="18" fill="#0F172A" fill-opacity="0.08"/>
+
+  <!-- Main Desktop Power Console -->
+  <rect x="48" y="106" width="206" height="214" rx="28" fill="url(#drillBox)" stroke="#D4CDD4" stroke-width="2"/>
+  <rect x="70" y="128" width="162" height="62" rx="12" fill="#1F241D"/>
+  <text x="151" y="164" text-anchor="middle" fill="#F9D5EA" font-family="monospace" font-size="24" font-weight="700">45.0</text>
+  <text x="151" y="180" text-anchor="middle" fill="#D4A12A" font-family="sans-serif" font-size="9" font-weight="700">x1000 RPM</text>
+
+  <!-- Rotary Control Knob -->
+  <circle cx="151" cy="242" r="34" fill="#2A3127"/>
+  <circle cx="151" cy="242" r="25" fill="url(#goldRing)"/>
+  <circle cx="151" cy="242" r="18" fill="#1F241D"/>
+  <rect x="149" y="227" width="4" height="10" rx="2" fill="#F9D5EA"/>
+
+  <!-- F/R Toggle & Foot Switch Indicator -->
+  <rect x="72" y="232" width="32" height="20" rx="6" fill="#E9E3E9"/>
+  <text x="88" y="246" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="9" font-weight="700">F/R</text>
+  <rect x="198" y="232" width="32" height="20" rx="6" fill="#E9E3E9"/>
+  <text x="214" y="246" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="9" font-weight="700">PED</text>
+
+  <!-- Cable -->
+  <path d="M151 320 C151 356, 305 356, 312 288" stroke="#333B30" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- Handpiece -->
+  <g transform="translate(284, 72) rotate(7)">
+    <rect x="14" y="0" width="22" height="26" rx="5" fill="#2A3127"/>
+    <path d="M8 26 L42 26 L44 150 C44 180, 36 202, 30 212 L20 212 C14 202, 6 180, 6 150 Z" fill="url(#drillPen)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="7" y="92" width="36" height="14" rx="4" fill="url(#goldRing)"/>
+    <rect x="22" y="212" width="6" height="26" fill="#94A3B8"/>
+    <path d="M20 236 C20 227, 30 227, 30 236 C30 247, 26.5 256, 25 256 C23.5 256, 20 247, 20 236 Z" fill="#F8FAFC" stroke="#CBD5E1"/>
+  </g>
+</svg>

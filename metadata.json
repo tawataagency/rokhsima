@@ -1,0 +1,8 @@
+{
+  "name": "رخ سیما",
+  "description": "پیش‌نمایش فروشگاه اینترنتی رخ سیما — لوازم آرایشی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

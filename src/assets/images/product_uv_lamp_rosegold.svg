@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lampRoseShell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6D7DF"/>
+      <stop offset="55%" stop-color="#E5B2BE"/>
+      <stop offset="100%" stop-color="#C98A9B"/>
+    </linearGradient>
+    <linearGradient id="lampRoseCavity" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3F2837"/>
+      <stop offset="100%" stop-color="#1E141B"/>
+    </linearGradient>
+    <linearGradient id="uvRoseGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="200" cy="316" rx="142" ry="22" fill="#0F172A" fill-opacity="0.09"/>
+  <path d="M52 292 C52 146, 120 76, 200 76 C280 76, 348 146, 348 292 L322 302 C314 298, 304 166, 200 166 C96 166, 86 298, 78 302 Z" fill="url(#lampRoseShell)" stroke="#C68798" stroke-width="2"/>
+  <path d="M78 294 C84 180, 128 118, 200 118 C272 118, 316 180, 322 294 Z" fill="url(#lampRoseCavity)"/>
+  <path d="M88 294 C94 190, 134 132, 200 132 C266 132, 306 190, 312 294 Z" fill="url(#uvRoseGlow)"/>
+
+  <circle cx="132" cy="176" r="4" fill="#FBCFE8"/>
+  <circle cx="164" cy="150" r="4" fill="#FBCFE8"/>
+  <circle cx="200" cy="142" r="4" fill="#FBCFE8"/>
+  <circle cx="236" cy="150" r="4" fill="#FBCFE8"/>
+  <circle cx="268" cy="176" r="4" fill="#FBCFE8"/>
+
+  <rect x="160" y="96" width="80" height="26" rx="8" fill="#231920"/>
+  <text x="200" y="114" text-anchor="middle" fill="#FBD2E9" font-family="monospace" font-size="14" font-weight="700">120W</text>
+  <rect x="64" y="294" width="272" height="16" rx="8" fill="#F5EEF1" stroke="#D8C2CA" stroke-width="1.5"/>
+</svg>

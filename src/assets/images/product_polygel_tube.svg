@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="polyTube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FCEEF2"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7D4DC"/>
+    </linearGradient>
+    <linearGradient id="goldPolyBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BD871A"/>
+      <stop offset="50%" stop-color="#F2CF6B"/>
+      <stop offset="100%" stop-color="#A67410"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="195" cy="346" rx="108" ry="16" fill="#0F172A" fill-opacity="0.08"/>
+  <!-- Crimped Tube Top -->
+  <path d="M124 66 L266 66 L256 268 L134 268 Z" fill="url(#polyTube)" stroke="#D4BEC8" stroke-width="2"/>
+  <rect x="122" y="54" width="146" height="16" rx="4" fill="#E8D8E0" stroke="#CBB6C0" stroke-width="1.5"/>
+  <rect x="134" y="96" width="122" height="10" fill="url(#goldPolyBand)"/>
+  <!-- Label -->
+  <rect x="148" y="128" width="94" height="108" rx="12" fill="#FFFDFD" stroke="#EAD7E0"/>
+  <text x="195" y="164" text-anchor="middle" fill="#3D6318" font-family="sans-serif" font-size="13" font-weight="800">POLYGEL</text>
+  <text x="195" y="182" text-anchor="middle" fill="#64748B" font-family="sans-serif" font-size="9" font-weight="600">NATURAL SCULPT</text>
+  <rect x="172" y="198" width="46" height="18" rx="9" fill="#F2BDC8"/>
+  <text x="195" y="211" text-anchor="middle" fill="#6E2E42" font-family="sans-serif" font-size="9" font-weight="700">60 g</text>
+  <!-- Screw Cap -->
+  <rect x="166" y="268" width="58" height="46" rx="8" fill="#1F241D"/>
+  <!-- Sculpted Polygel Swatch Drop -->
+  <path d="M276 286 C276 266, 326 266, 326 292 C326 318, 294 334, 278 320 C268 310, 276 298, 276 286 Z" fill="#F4C5D0" stroke="#D998A8" stroke-width="1.5"/>
+</svg>

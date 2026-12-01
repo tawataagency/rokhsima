@@ -1,0 +1,93 @@
+<svg viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="studioGlow" cx="68%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FAD5EA" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#D4A12A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1E251A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lampArch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F7EEF3"/>
+      <stop offset="100%" stop-color="#E6CFD9"/>
+    </linearGradient>
+    <linearGradient id="uvLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F9D5EA" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F9D5EA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89322"/>
+      <stop offset="50%" stop-color="#F1CD6A"/>
+      <stop offset="100%" stop-color="#B88116"/>
+    </linearGradient>
+    <linearGradient id="bottleRose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2B8C9"/>
+      <stop offset="100%" stop-color="#C96F8A"/>
+    </linearGradient>
+    <linearGradient id="bottleOlive" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#558225"/>
+      <stop offset="100%" stop-color="#2E4C11"/>
+    </linearGradient>
+    <linearGradient id="jarCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDFC"/>
+      <stop offset="100%" stop-color="#EAD9E2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#studioGlow)"/>
+
+  <!-- Decorative ambient rings -->
+  <circle cx="640" cy="260" r="210" stroke="#F9D5EA" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="640" cy="260" r="155" stroke="#D4A12A" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Marble nail desk surface -->
+  <ellipse cx="620" cy="430" rx="300" ry="44" fill="#0F140D" fill-opacity="0.5"/>
+  <rect x="340" y="390" width="540" height="30" rx="15" fill="#F8EFF4" fill-opacity="0.14" stroke="#F9D5EA" stroke-opacity="0.24"/>
+
+  <!-- UV/LED Lamp Arch -->
+  <g transform="translate(465, 165)">
+    <path d="M22 215 C22 86, 98 22, 185 22 C272 22, 348 86, 348 215 L322 224 C322 224, 305 112, 185 112 C65 112, 48 224, 48 224 Z" fill="url(#lampArch)"/>
+    <path d="M48 218 C48 118, 108 64, 185 64 C262 64, 322 118, 322 218 Z" fill="#2A2029"/>
+    <path d="M58 218 C64 134, 114 82, 185 82 C256 82, 306 134, 312 218 Z" fill="url(#uvLight)"/>
+    <!-- Gold trim on lamp -->
+    <path d="M126 32 C145 24, 225 24, 244 32" stroke="url(#goldTrim)" stroke-width="6" stroke-linecap="round"/>
+    <!-- LED display -->
+    <rect x="148" y="45" width="74" height="22" rx="6" fill="#1D221A"/>
+    <text x="185" y="60" text-anchor="middle" fill="#F9D5EA" font-family="sans-serif" font-size="12" font-weight="700">60s</text>
+    <!-- Base plate -->
+    <rect x="28" y="216" width="314" height="16" rx="8" fill="#E8D8E1"/>
+  </g>
+
+  <!-- Gel Polish Bottle 1 (Rose) -->
+  <g transform="translate(360, 248)">
+    <rect x="24" y="0" width="24" height="46" rx="4" fill="#22291E"/>
+    <rect x="22" y="42" width="28" height="8" rx="2" fill="url(#goldTrim)"/>
+    <rect x="8" y="50" width="56" height="88" rx="14" fill="url(#bottleRose)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="16" y="64" width="8" height="58" rx="4" fill="#FFFFFF" fill-opacity="0.32"/>
+    <rect x="20" y="78" width="32" height="32" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+    <circle cx="36" cy="94" r="8" fill="#D9779B"/>
+  </g>
+
+  <!-- Gel Polish Bottle 2 (Olive) -->
+  <g transform="translate(425, 266)">
+    <rect x="21" y="0" width="20" height="40" rx="4" fill="#1B2118"/>
+    <rect x="19" y="36" width="24" height="7" rx="2" fill="url(#goldTrim)"/>
+    <rect x="7" y="43" width="48" height="76" rx="12" fill="url(#bottleOlive)" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="14" y="56" width="7" height="48" rx="3.5" fill="#FFFFFF" fill-opacity="0.25"/>
+  </g>
+
+  <!-- Builder Gel Jar -->
+  <g transform="translate(770, 326)">
+    <ellipse cx="52" cy="54" rx="52" ry="16" fill="#D9C3CF"/>
+    <rect x="2" y="22" width="100" height="34" rx="14" fill="url(#jarCream)"/>
+    <ellipse cx="52" cy="22" rx="50" ry="15" fill="#FFFFFF" stroke="#E4CED9" stroke-width="2"/>
+    <ellipse cx="52" cy="22" rx="36" ry="10" fill="#F7BACB"/>
+    <ellipse cx="44" cy="20" rx="14" ry="3.5" fill="#FFFFFF" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Sculpting Brush -->
+  <g transform="translate(715, 210) rotate(24)">
+    <rect x="0" y="0" width="10" height="130" rx="5" fill="url(#goldTrim)"/>
+    <rect x="1" y="130" width="8" height="24" rx="2" fill="#E2E8F0"/>
+    <path d="M2 154 L8 154 L6.5 178 C6 183, 4 183, 3.5 178 Z" fill="#5A3928"/>
+  </g>
+</svg>

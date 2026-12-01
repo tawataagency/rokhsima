@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="steelBlade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="steelHandle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="342" rx="110" ry="16" fill="#0F172A" fill-opacity="0.08"/>
+  <g transform="translate(200, 195) rotate(-18) translate(-200, -195)">
+    <!-- Precision Tip Jaws -->
+    <path d="M188 74 L200 132 L182 146 L172 94 Z" fill="url(#steelBlade)" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M212 74 L200 132 L218 146 L228 94 Z" fill="url(#steelBlade)" stroke="#64748B" stroke-width="1.5"/>
+    <!-- Pivot Joint -->
+    <circle cx="200" cy="142" r="16" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+    <circle cx="200" cy="142" r="5" fill="#475569"/>
+    <!-- Ergonomic Handles -->
+    <path d="M188 154 C156 200, 144 260, 152 326 L168 326 C164 268, 174 210, 196 158 Z" fill="url(#steelHandle)" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M212 154 C244 200, 256 260, 248 326 L232 326 C236 268, 226 210, 204 158 Z" fill="url(#steelHandle)" stroke="#64748B" stroke-width="1.5"/>
+    <!-- Dual Leaf Spring -->
+    <path d="M170 218 C185 242, 196 270, 198 302" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M230 218 C215 242, 204 270, 202 302" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

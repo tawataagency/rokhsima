@@ -1,0 +1,64 @@
+<svg viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="polishGlow" cx="65%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#F9D5EA" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#9B3E5E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#221920" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldCap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B98418"/>
+      <stop offset="50%" stop-color="#F3D06B"/>
+      <stop offset="100%" stop-color="#9F6D0F"/>
+    </linearGradient>
+    <linearGradient id="glassCrimson" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B4234E"/>
+      <stop offset="100%" stop-color="#6B0F2B"/>
+    </linearGradient>
+    <linearGradient id="glassNude" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5DFDA"/>
+      <stop offset="100%" stop-color="#D4ACA6"/>
+    </linearGradient>
+    <linearGradient id="glassRose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4B2C4"/>
+      <stop offset="100%" stop-color="#C96D89"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#polishGlow)"/>
+
+  <!-- Three Nail Swatch Tips floating above -->
+  <g transform="translate(520, 74)">
+    <rect x="0" y="18" width="44" height="114" rx="22" transform="rotate(-14 22 75)" fill="#E6C9CC" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <rect x="64" y="0" width="44" height="118" rx="22" fill="#F9EFEA" stroke="#FFFFFF" stroke-opacity="0.6"/>
+    <rect x="128" y="16" width="44" height="114" rx="22" transform="rotate(14 150 73)" fill="#ECABC0" stroke="#FFFFFF" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Center Crimson Bottle -->
+  <g transform="translate(560, 185)">
+    <rect x="34" y="0" width="32" height="68" rx="6" fill="#1F241D"/>
+    <rect x="31" y="64" width="38" height="10" rx="3" fill="url(#goldCap)"/>
+    <rect x="10" y="74" width="80" height="132" rx="18" fill="url(#glassCrimson)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="22" y="92" width="10" height="94" rx="5" fill="#FFFFFF" fill-opacity="0.28"/>
+    <rect x="28" y="114" width="44" height="48" rx="8" fill="#FFF8FA" fill-opacity="0.92"/>
+    <circle cx="50" cy="138" r="12" fill="#8E183D"/>
+  </g>
+
+  <!-- Left Nude Bottle -->
+  <g transform="translate(435, 222) rotate(-6)">
+    <rect x="28" y="0" width="26" height="54" rx="5" fill="#23291E"/>
+    <rect x="25" y="50" width="32" height="8" rx="2.5" fill="url(#goldCap)"/>
+    <rect x="8" y="58" width="66" height="108" rx="16" fill="url(#glassNude)" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="18" y="74" width="8" height="74" rx="4" fill="#FFFFFF" fill-opacity="0.4"/>
+  </g>
+
+  <!-- Right Rose Bottle -->
+  <g transform="translate(705, 215) rotate(6)">
+    <rect x="28" y="0" width="26" height="54" rx="5" fill="#23291E"/>
+    <rect x="25" y="50" width="32" height="8" rx="2.5" fill="url(#goldCap)"/>
+    <rect x="8" y="58" width="66" height="108" rx="16" fill="url(#glassRose)" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="18" y="74" width="8" height="74" rx="4" fill="#FFFFFF" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Glossy gel drop on pedestal -->
+  <path d="M510 426 C535 408, 690 408, 725 426 C748 438, 735 456, 618 456 C500 456, 488 438, 510 426 Z" fill="#F9D5EA" fill-opacity="0.22"/>
+</svg>

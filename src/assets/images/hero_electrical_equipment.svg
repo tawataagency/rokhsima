@@ -1,0 +1,54 @@
+<svg viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="drillGlow" cx="65%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#D4A12A" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#3D6318" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1A2117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="drillBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6DCE2"/>
+    </linearGradient>
+    <linearGradient id="handpieceGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D8DDE6"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B9C1CE"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BD871A"/>
+      <stop offset="50%" stop-color="#F2CF6B"/>
+      <stop offset="100%" stop-color="#AA7612"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#drillGlow)"/>
+
+  <!-- Pro Nail Drill Console Unit -->
+  <g transform="translate(450, 145)">
+    <rect x="0" y="30" width="240" height="190" rx="28" fill="url(#drillBody)" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="24" y="54" width="192" height="68" rx="14" fill="#1E251B"/>
+    <text x="120" y="96" text-anchor="middle" fill="#F9D5EA" font-family="monospace" font-size="26" font-weight="700">45,000</text>
+    <text x="120" y="114" text-anchor="middle" fill="#D4A12A" font-family="sans-serif" font-size="10" font-weight="600">RPM · PRO DRILL</text>
+    <!-- Rotary Speed Dial -->
+    <circle cx="120" cy="170" r="32" fill="#273022"/>
+    <circle cx="120" cy="170" r="24" fill="url(#goldAccent)"/>
+    <circle cx="120" cy="170" r="17" fill="#1E251B"/>
+    <rect x="118" y="156" width="4" height="10" rx="2" fill="#F9D5EA"/>
+    <!-- Direction buttons -->
+    <rect x="34" y="160" width="34" height="20" rx="6" fill="#EFE4EB"/>
+    <rect x="172" y="160" width="34" height="20" rx="6" fill="#EFE4EB"/>
+  </g>
+
+  <!-- Coiled Cable -->
+  <path d="M570 365 C570 435, 760 440, 770 345" stroke="#2D3728" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+  <!-- Ergonomic Handpiece -->
+  <g transform="translate(742, 110) rotate(12)">
+    <rect x="12" y="0" width="24" height="26" rx="6" fill="#2A3127"/>
+    <path d="M8 26 L40 26 L44 135 C44 165, 36 185, 29 195 L19 195 C12 185, 4 165, 4 135 Z" fill="url(#handpieceGrad)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="6" y="78" width="36" height="14" rx="4" fill="url(#goldAccent)"/>
+    <!-- Ceramic Flame Bit -->
+    <rect x="21" y="195" width="6" height="24" fill="#94A3B8"/>
+    <path d="M19 218 C19 208, 29 208, 29 218 C29 229, 25.5 238, 24 238 C22.5 238, 19 229, 19 218 Z" fill="#F8FAFC" stroke="#CBD5E1"/>
+  </g>
+</svg>
